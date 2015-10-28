@@ -33,3 +33,5 @@
       1. list
       1. size
       1. other...
+
+Show and hide constants should be ordered respectively; unless, for readability, pairing them to show the toggling makes more sense.
