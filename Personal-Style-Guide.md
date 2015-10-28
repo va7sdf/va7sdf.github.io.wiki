@@ -5,7 +5,8 @@
 1. Ink **MANDATORY** root (See [Glossary](http://ink.sapo.pt/glossary/))
 1. Ink JavaScript UI components root
 1. Ink visibility constants
-  1. show / hide
+  1. show
+  1. hide
 1. Ink dimension constants
   1. width
 1. Ink position constants
