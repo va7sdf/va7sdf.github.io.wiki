@@ -1,5 +1,4 @@
 ### Order of CSS Classes
-(never ID's)
 
 1. Custom class(es) in descending hierarchy
 1. Ink **MANDATORY** root (See [Glossary](http://ink.sapo.pt/glossary/))
@@ -34,4 +33,6 @@
       1. size
       1. other...
 
-Show and hide constants should be ordered respectively; unless, for readability, pairing them to show the toggling makes more sense.
+**NOTES:**
+* Never use ID's
+* Show and hide constants should be ordered respectively; unless, for readability, pairing them to show the toggling makes more sense.
