@@ -4,10 +4,10 @@
 1. Custom class(es) in descending hierarchy
 1. Ink **MANDATORY** root (See [Glossary](http://ink.sapo.pt/glossary/))
 1. Ink JavaScript UI components root
-1. Ink visibility constants (descending screen sizes)
+1. Ink visibility constants (descending screen sizes with ```*-all``` first, where applicable)
   1. show
   1. hide
-1. Ink dimension constants (descending screen sizes)
+1. Ink dimension constants (descending screen sizes with ```*-all``` first, where applicable)
   1. width
 1. Ink position constants
   1. horizontal
