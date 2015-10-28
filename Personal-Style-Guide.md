@@ -2,7 +2,8 @@
 (never ID's)
 
 1. Custom class(es) in descending hierarchy
-1. Ink **MANDATORY** root classes (See [Glossary](http://ink.sapo.pt/glossary/))
+1. Ink **MANDATORY** root (See [Glossary](http://ink.sapo.pt/glossary/))
+1. Ink JavaScript UI components root
 1. Ink visibility constants
   1. show / hide
 1. Ink dimension constants
