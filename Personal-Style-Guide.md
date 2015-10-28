@@ -23,6 +23,7 @@
   1. family
   1. weight
   1. size
+  1. case
 1. Remaining Ink control specific constants
 1. External class(es)
   1. Font Awesome
